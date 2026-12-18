@@ -1,5 +1,12 @@
 name: 2_workflow_events
-on: push
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  cron:
+    - "*/5 * * * *"
+
+
 jobs:
   echo:
     runs-on: ubuntu-latest

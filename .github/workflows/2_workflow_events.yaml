@@ -1,10 +1,9 @@
 name: 2_workflow_events
 on:
-  push:
+
   pull_request:
   workflow_dispatch:
-  schedule:
-    - cron: "*/5 * * * *"
+
 
 
 

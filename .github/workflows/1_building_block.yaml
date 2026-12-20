@@ -1,5 +1,5 @@
 name: 1_building_block
-on: pull_request
+on: workflow_dispatch
 jobs:
   echo-hello:
     runs-on: ubuntu-latest

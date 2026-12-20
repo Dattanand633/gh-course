@@ -1,0 +1,11 @@
+name: 3_workflow_runners
+
+on: push
+jobs:
+  ubuntu-echo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: show os
+        run: |
+          echo "This is runnign on an ubuntu runner"
+          echo " Runner OS : $RUNNER_OS"
